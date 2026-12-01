@@ -1,0 +1,84 @@
+{
+  "nav": {
+    "groups": "ग्रुप",
+    "about": "हमारे बारे में",
+    "features": "सुविधाएँ",
+    "newGroup": "नया ग्रुप"
+  },
+  "account": {
+    "signIn": "साइन इन",
+    "myGroups": "मेरे ग्रुप",
+    "wrapped": "मेरा Wrapped",
+    "admin": "एडमिन पैनल",
+    "pushOn": "पуш अधिसूचनाएँ ON",
+    "pushOff": "पуш अधिसूचनाएँ OFF",
+    "webhook": "वेबहुक URL",
+    "export": "मेरा डेटा export करें",
+    "import": "बैकअप import करें",
+    "language": "भाषा",
+    "deleteAccount": "अकाउंट हटाएँ",
+    "signOut": "साइन आउट"
+  },
+  "groups": {
+    "title": "आपके গ্রуп",
+    "subtitle": "किसी भी ग्रुप को खोलने के लिए उस पर टैप करें।",
+    "newGroup": "नया ग्रुप",
+    "groups": "ग्रुप",
+    "expenses": "खर्चे",
+    "volume": "कुल राशि",
+    "active": "सक्रिय",
+    "pinned": "पिन किए गए",
+    "continue": "जारी रखें",
+    "searchPlaceholder": "ग्रुप, मेंबर खोजें…",
+    "crossGroupOwes": "आपका कुल बकाया",
+    "settleEverywhere": "हर ग्रुप में चुकता करें",
+    "acrossGroups": "{n}ग्रुप में"
+  },
+  "group": {
+    "tabs": {
+      "expenses": "खर्चे",
+      "balances": "बैलेंस",
+      "charts": "चार्ट",
+      "members": "सदस्य",
+      "activity": "गतिविधि",
+      "polls": "पोल"
+    },
+    "stats": {
+      "total": "कुल खर्च",
+      "perPerson": "प्रति व्यक्ति",
+      "expenses": "खर्चे"
+    },
+    "chips": {
+      "clone": "ग्रुप कॉपी करें",
+      "importCsv": "CSV import",
+      "publicLink": "पब्लिक लिंक",
+      "emailImport": "ईमेल import",
+      "qr": "QR invite",
+      "mute": "Mute",
+      "muted": "Muted",
+      "settleAll": "सब चुकता करें",
+      "cover": "कवर"
+    },
+    "back": "ग्रुप",
+    "addExpense": "खर्चा जोड़ें",
+    "editExpense": "खर्चा संपादित करें",
+    "requestMoney": "पैसे माँге",
+    "recordPayment": "भुगतानदर्ज करें",
+    "newPot": "नया पॉट",
+    "add": "जोड़ें",
+    "pots": "पॉट्स",
+    "requests": "पैसों के अनुरोध",
+    "payments": "दर्ज भुगतान",
+    "netBalance": "शेष राशि",
+    "settleUp": "हिसाब चुकता करें",
+    "copySummary": "सारांश कॉपी करें"
+  },
+  "common": {
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "delete": "हटाएँ",
+    "edit": "संपादित करें",
+    "copy": "कॉपी करें",
+    "close": "बंद करें"
+  }
+}

@@ -1,0 +1,38 @@
+<svg width="1170" height="2532" viewBox="0 0 1170 2532" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101014"/><stop offset="1" stop-color="#0B0B0F"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="40" y="40" width="1090" height="2452" rx="72"/></clipPath>
+  </defs>
+  <rect width="1170" height="2532" rx="110" fill="#2C2C2E"/>
+  <rect x="40" y="40" width="1090" height="2452" rx="72" fill="url(#scr)"/>
+  <g clip-path="url(#screen)">
+  <text x="585" y="210" text-anchor="middle" font-family="system-ui" font-size="64" font-weight="800" fill="#FFFFFF">Balances</text>
+  <rect x="90" y="300" width="990" height="240" rx="36" fill="#1C1C1E"/>
+  <text x="120" y="352" font-family="system-ui" font-size="26" font-weight="700" fill="#8E8E93">NET BALANCE</text>
+  <circle cx="140" cy="420" r="34" fill="#5E5CE6"/><text x="140" y="432" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" font-family="system-ui">A</text>
+  <text x="196" y="412" font-family="system-ui" font-size="30" font-weight="650" fill="#FFFFFF">Araan</text>
+  <text x="196" y="448" font-family="system-ui" font-size="22" fill="#8E8E93">paid ₹1,690 · share ₹1,020</text>
+  <text x="1050" y="430" text-anchor="end" font-family="system-ui" font-size="34" font-weight="800" fill="#30D158">+₹670</text>
+  <circle cx="140" cy="500" r="34" fill="#FF9F0A"/><text x="140" y="512" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" font-family="system-ui">S</text>
+  <text x="196" y="492" font-family="system-ui" font-size="30" font-weight="650" fill="#FFFFFF">Sam</text>
+  <text x="196" y="528" font-family="system-ui" font-size="22" fill="#8E8E93">paid ₹450 · share ₹1,020</text>
+  <text x="1050" y="510" text-anchor="end" font-family="system-ui" font-size="34" font-weight="800" fill="#FF453A">−₹670</text>
+  <rect x="90" y="580" width="990" height="210" rx="36" fill="#1C1C1E"/>
+  <text x="120" y="632" font-family="system-ui" font-size="26" font-weight="700" fill="#8E8E93">SETTLE UP</text>
+  <circle cx="140" cy="700" r="30" fill="#FF9F0A"/><text x="140" y="710" text-anchor="middle" font-size="26" font-weight="700" fill="#fff" font-family="system-ui">S</text>
+  <text x="190" y="692" font-family="system-ui" font-size="28" fill="#FFFFFF"><tspan font-weight="700">Sam</tspan><tspan fill="#8E8E93"> pays </tspan><tspan font-weight="700">Araan</tspan></text>
+  <text x="190" y="726" font-family="system-ui" font-size="22" fill="#8E8E93">one tap — UPI deep-link ready</text>
+  <text x="1050" y="712" text-anchor="end" font-family="system-ui" font-size="32" font-weight="800" fill="#0A84FF">₹670</text>
+  <rect x="850" y="740" width="200" height="34" rx="17" fill="#30D15833"/>
+  <text x="950" y="763" text-anchor="middle" font-family="system-ui" font-size="20" font-weight="700" fill="#30D158">UPI</text>
+  <rect x="90" y="2312" width="990" height="150" rx="40" fill="#1C1C1E"/><circle cx="213.75" cy="2364" r="10" fill="#8E8E93"/>
+      <text x="213.75" y="2420" text-anchor="middle" font-family="system-ui" font-size="22" font-weight="500" fill="#8E8E93">Expenses</text><circle cx="461.25" cy="2364" r="10" fill="#0A84FF"/>
+      <text x="461.25" y="2420" text-anchor="middle" font-family="system-ui" font-size="22" font-weight="700" fill="#0A84FF">Balances</text><circle cx="708.75" cy="2364" r="10" fill="#8E8E93"/>
+      <text x="708.75" y="2420" text-anchor="middle" font-family="system-ui" font-size="22" font-weight="500" fill="#8E8E93">Charts</text><circle cx="956.25" cy="2364" r="10" fill="#8E8E93"/>
+      <text x="956.25" y="2420" text-anchor="middle" font-family="system-ui" font-size="22" font-weight="500" fill="#8E8E93">Members</text>
+</g>
+  <rect x="425" y="62" width="320" height="44" rx="22" fill="#000"/>
+  <text x="585" y="92" text-anchor="middle" font-family="system-ui" font-size="26" font-weight="700" fill="#FFFFFF">9:41</text>
+</svg>

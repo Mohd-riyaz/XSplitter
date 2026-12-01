@@ -1,0 +1,84 @@
+{
+  "nav": {
+    "groups": "Groups",
+    "about": "About",
+    "features": "Features",
+    "newGroup": "New group"
+  },
+  "account": {
+    "signIn": "Sign in",
+    "myGroups": "My groups",
+    "wrapped": "My Wrapped",
+    "admin": "Admin panel",
+    "pushOn": "Push notifications on",
+    "pushOff": "Push notifications off",
+    "webhook": "Webhook URL",
+    "export": "Export my data",
+    "import": "Import backup",
+    "language": "Language",
+    "deleteAccount": "Delete account",
+    "signOut": "Sign out"
+  },
+  "groups": {
+    "title": "Your groups",
+    "subtitle": "Tap a group to open it. Pin the ones you use most.",
+    "newGroup": "New group",
+    "groups": "Groups",
+    "expenses": "Expenses",
+    "volume": "Volume",
+    "active": "ACTIVE",
+    "pinned": "PINNED",
+    "continue": "CONTINUE",
+    "searchPlaceholder": "Search groups, members…",
+    "crossGroupOwes": "You owe across groups",
+    "settleEverywhere": "Settle everywhere",
+    "acrossGroups": "across {n} groups"
+  },
+  "group": {
+    "tabs": {
+      "expenses": "Expenses",
+      "balances": "Balances",
+      "charts": "Charts",
+      "members": "Members",
+      "activity": "Activity",
+      "polls": "Polls"
+    },
+    "stats": {
+      "total": "Total spent",
+      "perPerson": "Per person",
+      "expenses": "Expenses"
+    },
+    "chips": {
+      "clone": "Clone group",
+      "importCsv": "Import CSV",
+      "publicLink": "Public link",
+      "emailImport": "Email import",
+      "qr": "QR invite",
+      "mute": "Mute",
+      "muted": "Muted",
+      "settleAll": "Settle all",
+      "cover": "Cover"
+    },
+    "back": "Groups",
+    "addExpense": "Add expense",
+    "editExpense": "Edit expense",
+    "requestMoney": "Request money",
+    "recordPayment": "Record payment",
+    "newPot": "New pot",
+    "add": "Add",
+    "pots": "Pots",
+    "requests": "Money requests",
+    "payments": "Payments recorded",
+    "netBalance": "Net balance",
+    "settleUp": "Settle up",
+    "copySummary": "Copy summary"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "copy": "Copy",
+    "close": "Close"
+  }
+}
