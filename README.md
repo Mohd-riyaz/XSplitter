@@ -2,7 +2,7 @@
 
 Split expenses effortlessly with friends, family, and roommates. Rebuilt on the latest stack with a native iOS feel: solid grouped cards,
 liquid-glass chrome, spring animations, a bottom tab bar / dock, bottom
-sheets, and an animated "Hello, Araan 👋" greeting.
+sheets, and an animated greeting.
 
 ## Tech stack (v2)
 
